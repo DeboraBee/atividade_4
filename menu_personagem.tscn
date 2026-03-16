@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://dso1pdvq4pv36"]
+
+[node name="MenuPersonagem" type="Control" unique_id=765456896]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TabContainer" type="TabContainer" parent="." unique_id=254070941]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 40.0
+current_tab = 0
+
+[node name="Status" type="MarginContainer" parent="TabContainer" unique_id=1592106247]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+metadata/_tab_index = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Status" unique_id=1003952743]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="AtaqueLabel" type="Label" parent="TabContainer/Status/VBoxContainer" unique_id=1140687893]
+layout_mode = 2
+text = "⚔️ Ataque: 15"
+
+[node name="DefesaLabel" type="Label" parent="TabContainer/Status/VBoxContainer" unique_id=735585259]
+layout_mode = 2
+text = "🛡️ Defesa: 10"
+
+[node name="VelocidadeLabel" type="Label" parent="TabContainer/Status/VBoxContainer" unique_id=1501293948]
+layout_mode = 2
+text = "🏃 Velocidade: 8"
+
+[node name="Mochila" type="MarginContainer" parent="TabContainer" unique_id=1962822465]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TabContainer/Mochila" unique_id=982606411]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Item1" type="Button" parent="TabContainer/Mochila/HBoxContainer" unique_id=2112700086]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Poção🧴"
+
+[node name="Item2" type="Button" parent="TabContainer/Mochila/HBoxContainer" unique_id=1978652380]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Pergaminho 📜"
+
+[node name="Item3" type="Button" parent="TabContainer/Mochila/HBoxContainer" unique_id=1756979318]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Chave 🔑"
